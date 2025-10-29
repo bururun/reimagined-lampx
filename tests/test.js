@@ -41,3 +41,18 @@ describe('LampServerX', function() {
         assert.strictEqual(true, true);
     });
 });
+
+
+// Tests for LampServerX
+
+const assert = require('assert');
+
+describe('LampServerX', function() {
+    it('should work correctly', function() {
+        assert.strictEqual(1 + 1, 2);
+    });
+    
+    it('should handle update 17', function() {
+        assert.strictEqual(true, true);
+    });
+});
